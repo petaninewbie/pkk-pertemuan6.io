@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modul PKK Kelas XII TKJ - Pertemuan 6</title>
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --secondary-color: #34495e;
+            --accent-color: #3498db;
+            --text-color: #333;
+            --bg-color: #f4f7f6;
+            --white: #ffffff;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: var(--white);
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        header {
+            border-bottom: 3px solid var(--primary-color);
+            margin-bottom: 30px;
+            padding-bottom: 10px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            color: var(--primary-color);
+            text-transform: uppercase;
+            font-size: 24px;
+        }
+
+        header p {
+            margin: 5px 0;
+            color: var(--secondary-color);
+            font-weight: bold;
+        }
+
+        h2 {
+            color: var(--accent-color);
+            border-left: 5px solid var(--accent-color);
+            padding-left: 15px;
+            margin-top: 30px;
+        }
+
+        .theory-box {
+            background: #eef2f3;
+            padding: 20px;
+            border-radius: 5px;
+            margin-bottom: 20px;
+        }
+
+        .case-study {
+            background: #fff3cd;
+            border: 1px solid #ffeeba;
+            padding: 20px;
+            border-radius: 5px;
+            margin: 20px 0;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+
+        table, th, td {
+            border: 1px solid #ddd;
+        }
+
+        th {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 12px;
+            text-align: left;
+        }
+
+        td {
+            padding: 12px;
+        }
+
+        .input-field {
+            width: 100%;
+            padding: 8px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box;
+        }
+
+        .btn-print {
+            background-color: var(--accent-color);
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+            float: right;
+        }
+
+        .btn-print:hover {
+            background-color: #2980b9;
+        }
+
+        @media print {
+            .btn-print { display: none; }
+            body { background: white; padding: 0; }
+            .container { box-shadow: none; width: 100%; }
+        }
+
+        .footer {
+            margin-top: 50px;
+            font-size: 12px;
+            text-align: center;
+            color: #777;
+            border-top: 1px solid #ddd;
+            padding-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <button class="btn-print" onclick="window.print()">Cetak PDF</button>
+    
+    <header>
+        <h1>Modul Ajar: Produk Kreatif & Kewirausahaan</h1>
+        <p>Kelas XII Teknik Komputer dan Jaringan (TKJ) - Semester Genap</p>
+        <span>Pertemuan 6: Administrasi Keuangan Usaha IT</span>
+    </header>
+
+    <section id="kajian-teori">
+        <h2>I. Kajian Teoritis</h2>
+        <div class="theory-box">
+            <p><strong>Administrasi Keuangan</strong> adalah proses pengelolaan keuangan yang mencakup perencanaan, pencatatan, dan pelaporan modal serta laba. Bagi seorang <em>Technopreneur</em>, laporan keuangan berfungsi sebagai indikator kesehatan proyek.</p>
+            <ul>
+                <li><strong>Pendapatan (Revenue):</strong> Total uang masuk dari jasa instalasi, konfigurasi, atau servis.</li>
+                <li><strong>HPP (Beban Pokok Penjualan):</strong> Biaya langsung yang habis terpakai untuk proyek (Kabel, Router, Konektor).</li>
+                <li><strong>Beban Operasional:</strong> Biaya pendukung aktivitas bisnis (Bensin, makan tim, sewa tangga).</li>
+                <li><strong>Laba Bersih:</strong> Sisa uang setelah pendapatan dikurangi seluruh pengeluaran.</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="studi-kasus">
+        <h2>II. Studi Kasus: Proyek RT/RW Net Maju Jaya</h2>
+        <div class="case-study">
+            <p><strong>Skenario:</strong><br>
+            Tim Anda mendapatkan proyek instalasi internet untuk 5 rumah pelanggan. Estimasi pengerjaan adalah 1 minggu. Berikut data keuangannya:</p>
+            <ul>
+                <li><strong>Pemasukan:</strong> Biaya instalasi per rumah Rp 500.000.</li>
+                <li><strong>Belanja Alat:</strong> 1 unit MikroTik (Rp 600.000), 1 Roll Kabel UTP (Rp 550.000), Konektor RJ45 (Rp 50.000), Tiang & Klem (Rp 200.000).</li>
+                <li><strong>Operasional:</strong> Transportasi bensin (Rp 100.000), Konsumsi tim (Rp 150.000), Sewa Tangga (Rp 50.000).</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="lkpd">
+        <h2>III. Lembar Kerja Siswa (LKPD)</h2>
+        <p>Silakan isi tabel laporan laba rugi di bawah ini berdasarkan studi kasus di atas:</p>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th>Komponen</th>
+                    <th>Detail Perhitungan</th>
+                    <th>Jumlah (Rp)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>TOTAL PENDAPATAN</strong></td>
+                    <td>5 Rumah x Rp 500.000</td>
+                    <td><input type="text" class="input-field" placeholder="Rp 2.500.000"></td>
+                </tr>
+                <tr>
+                    <td colspan="3" style="background: #f9f9f9;"><strong>BEBAN POKOK (HPP)</strong></td>
+                </tr>
+                <tr>
+                    <td>Bahan Baku (Mikrotik, Kabel, dll)</td>
+                    <td>Rp 600rb + 550rb + 50rb + 200rb</td>
+                    <td><input type="text" class="input-field" placeholder="Rp 1.400.000"></td>
+                </tr>
+                <tr>
+                    <td colspan="3" style="background: #f9f9f9;"><strong>BEBAN OPERASIONAL</strong></td>
+                </tr>
+                <tr>
+                    <td>Transport & Konsumsi</td>
+                    <td>Rp 100rb + 150rb + 50rb</td>
+                    <td><input type="text" class="input-field" placeholder="Rp 300.000"></td>
+                </tr>
+                <tr style="background: #eef2f3; font-weight: bold;">
+                    <td>LABA BERSIH</td>
+                    <td>Total Pendapatan - (HPP + Operasional)</td>
+                    <td><input type="text" class="input-field" placeholder="Rp 800.000"></td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section id="evaluasi">
+        <h2>IV. Analisis & Evaluasi</h2>
+        <p>Jawablah pertanyaan berikut sebagai bahan diskusi:</p>
+        <ol>
+            <li>Jika proyek ini dikerjakan oleh 2 orang anggota tim, berapakah pembagian keuntungan per orang?</li>
+            <li>Mengapa biaya "Sewa Tangga" dimasukkan ke beban operasional, bukan ke beban bahan baku?</li>
+            <li>Apa yang harus dilakukan jika ternyata harga kabel naik 20% saat proyek dimulai?</li>
+        </ol>
+    </section>
+
+    <div class="footer">
+        <p>&copy; 2026 Modul PKK TKJ - SMK Negeri 4 Jakarta. Materi ini dibuat untuk tujuan pendidikan.</p>
+    </div>
+</div>
+
+</body>
+</html>
